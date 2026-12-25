@@ -17,6 +17,7 @@ OOGUI is part of the One Off Computer System. The rules for every OOCS repositor
   setup.roles: coordinated
   setup.hub: oocs
   setup.model: none
+  setup.accepted: 2026-12-25
   <!-- sdlc:end -->
 
   `setup.hub: oocs`: what OOCS is, how its work reaches the owner and what it uses of the machine are in the
